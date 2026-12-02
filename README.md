@@ -1,29 +1,32 @@
 # Hi, I'm Giovanni 👋
 
-### Computer Science Student | Aspiring Backend Developer
+## Computer Science Student | Aspiring Java Backend Engineer
 
-I'm a Computer Science student at the [University of Insubria](https://www.uninsubria.it/), Italy, interested in backend development, database design, and software engineering.
+I'm a Computer Science student at the [University of Insubria](https://www.uninsubria.it/), Italy, interested in backend development, database systems, and software engineering.
 
-I have hands-on experience building web applications with **PHP and MySQL**, including an MVC-based blog with article management, user accounts, comments, and content moderation. I'm also developing my Java skills through academic projects, focusing on object-oriented programming, data management, and maintainable software architecture.
+I have experience developing applications with Java, PHP, and MySQL through academic and personal projects. I'm particularly interested in object-oriented programming, relational database design, and building maintainable software architectures.
 
-### Technical Skills
+## Technical Skills
 
-* **Languages:** Java, PHP, SQL, HTML, CSS
-* **Backend Development:** PHP, MVC architecture, CRUD operations, object-oriented programming
-* **Databases & Data Management:** MySQL, relational database design, SQL queries, CSV file persistence
-* **Tools & Environment:** Git, GitHub, Linux, XAMPP, IntelliJ IDEA
-* **Currently Learning:** Spring Boot, REST API development, cloud technologies
+- **Programming Languages:** Java, PHP, SQL, HTML, CSS
+- **Backend & Software Engineering:** Object-Oriented Programming, MVC Architecture, CRUD Operations
+- **Databases:** MySQL, Relational Database Design, SQL Queries
+- **Tools & Environment:** Git, GitHub, Linux, IntelliJ IDEA, XAMPP
+- **Currently Learning:** Spring Boot, REST API Development, PostgreSQL
 
-### Featured Projects
+## Featured Projects
 
-* **[CineMax](https://github.com/moraaad/CineMax)** - A Java-based cinema management system developed as part of the Interdisciplinary Laboratory A course at the University of Insubria. The application features a terminal-based interface, film screening management, user authentication with role-based access, and booking management, using CSV files for data persistence.
+- **[CineMax](https://github.com/moraaad/CineMax)** - A Java-based cinema management system developed as part of the Interdisciplinary Laboratory A course at the University of Insubria. Features include film screening management, role-based authentication, and booking management, with CSV-based data persistence.
 
-* **[Progetto Eco](https://github.com/Giova2217/ProgettoEco)** - An eco-sustainability blog built with PHP and MySQL, featuring MVC architecture, article management, user accounts, comments, image uploads, and content moderation.
+- **[Progetto Eco](https://github.com/giovannitrupia/ProgettoEco)** - An eco-sustainability blog built with PHP and MySQL, featuring MVC architecture, article management, user accounts, comments, image uploads, and content moderation.
 
-### Career Interests
+## Career Interests
 
-I'm working towards a career in backend engineering, with a particular interest in Java-based systems, database-driven applications, software architecture, and cloud technologies. I'm open to international opportunities, including remote positions.
+I'm working towards a career in backend engineering, focusing on Java-based applications, database systems, enterprise software development, and software architecture.
 
-### Contact
+I'm interested in professional opportunities where I can continue developing my engineering skills and contribute to reliable, maintainable software.
 
-* **Email:** [giovanni.trupia.dev@gmail.com](mailto:giovanni.trupia.dev@gmail.com)
+## Contact
+
+- **Email:** giovanni.trupia.dev@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/giovanni-trupia
